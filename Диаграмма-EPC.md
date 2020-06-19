@@ -1,1 +1,1 @@
-[[/EPC.png]]
+EPC.png
