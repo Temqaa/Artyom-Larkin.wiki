@@ -1,1 +1,1 @@
-EPC.png
+https://github.com/Temqaa/Artyom-Larkin/blob/master/EPC.png?raw=true
