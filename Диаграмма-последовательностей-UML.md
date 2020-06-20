@@ -1,1 +1,1 @@
-https://github.com/Temqaa/Artyom-Larkin/blob/master/UML.jpg
+![](https://github.com/Temqaa/Artyom-Larkin/blob/master/UML.jpg)
