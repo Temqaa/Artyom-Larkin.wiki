@@ -1,1 +1,1 @@
-https://github.com/Temqaa/Artyom-Larkin/blob/master/UML%20classes.jpg
+![](https://github.com/Temqaa/Artyom-Larkin/blob/master/UML%20classes.jpg)
